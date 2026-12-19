@@ -167,3 +167,4 @@
 2026-12-16T19:31:58Z success latest_date=2026-12-16 rows=1033 missing_days_count=1 forward_filled_ratio=0.000000
 2026-12-17T15:54:58Z success latest_date=2026-12-17 rows=1034 missing_days_count=1 forward_filled_ratio=0.000000
 2026-12-18T15:52:27Z success latest_date=2026-12-18 rows=1035 missing_days_count=1 forward_filled_ratio=0.000000
+2026-12-19T15:05:02Z No new Baltic data latest_api_date=2026-12-18 latest_local_date=2026-12-18
