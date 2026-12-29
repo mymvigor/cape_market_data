@@ -177,3 +177,4 @@
 2026-12-26T15:47:50Z No new Baltic data latest_api_date=2026-12-24 latest_local_date=2026-12-24
 2026-12-27T16:24:45Z No new Baltic data latest_api_date=2026-12-24 latest_local_date=2026-12-24
 2026-12-28T20:12:33Z No new Baltic data latest_api_date=2026-12-24 latest_local_date=2026-12-24
+2026-12-29T17:26:39Z No new Baltic data latest_api_date=2026-12-24 latest_local_date=2026-12-24
